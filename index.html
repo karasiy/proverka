@@ -1,0 +1,190 @@
+<!--
+  Автор: Алехин Илья
+  Группа: 1ИП-1-25
+  Использованные нейросети: Gemini
+  Ссылка на онлайн-версию (если есть, можно GitHub Pages) – опционально
+-->
+
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Сайт-помощник первокурсника ИСП</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="header-container">
+        <h1>Помощник Первокурсника</h1>
+        <button
+          id="theme-toggle"
+          class="btn-theme"
+          aria-label="Переключить тему"
+        >
+          <svg
+            id="theme-icon"
+            xmlns="http://www.w3.org/2000/svg"
+            width="20"
+            height="20"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          >
+            <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z" />
+          </svg>
+          <span id="theme-text">Тёмная тема</span>
+        </button>
+      </div>
+    </header>
+
+    <nav class="site-nav">
+      <a href="#schedule">Расписание</a>
+      <a href="#links">Полезные ссылки</a>
+      <a href="#cheatsheet">Шпаргалка</a>
+    </nav>
+
+    <main class="main-content">
+      <section id="schedule" class="content-section">
+        <h2>Расписание занятий</h2>
+        <div class="table-responsive">
+          <table class="schedule-table">
+            <thead>
+              <tr>
+                <th>День</th>
+                <th>Пара</th>
+                <th>Дисциплина</th>
+                <th>Кабинет</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td rowspan="2" class="day-cell">Понедельник</td>
+                <td>1 (08:30)</td>
+                <td>Основы программирования</td>
+                <td>Лаб. 302</td>
+              </tr>
+              <tr>
+                <td>2 (10:10)</td>
+                <td>Архитектура аппаратных средств</td>
+                <td>Каб. 405</td>
+              </tr>
+              <tr>
+                <td rowspan="2" class="day-cell">Среда</td>
+                <td>1 (08:30)</td>
+                <td>Операционные системы</td>
+                <td>Лаб. 305</td>
+              </tr>
+              <tr>
+                <td>2 (10:10)</td>
+                <td>Иностранный язык в проф. деятельности</td>
+                <td>Каб. 210</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section id="links" class="content-section">
+        <h2>Полезные ссылки для ИСП</h2>
+        <div class="links-grid">
+          <a
+            href="https://docs.python.org/3/"
+            target="_blank"
+            class="link-card"
+          >
+            <h3>Python Docs</h3>
+            <p>Официальная документация по языку программирования Python.</p>
+          </a>
+          <a
+            href="https://developer.mozilla.org/ru/"
+            target="_blank"
+            class="link-card"
+          >
+            <h3>MDN Web Docs</h3>
+            <p>Лучший справочник по HTML, CSS и JavaScript.</p>
+          </a>
+          <a href="https://github.com" target="_blank" class="link-card">
+            <h3>GitHub</h3>
+            <p>
+              Платформа для хостинга кода и совместной работы над проектами.
+            </p>
+          </a>
+          <a href="https://stackoverflow.com" target="_blank" class="link-card">
+            <h3>Stack Overflow</h3>
+            <p>
+              Сообщество взаимопомощи для разработчиков. Ответы на любые
+              вопросы.
+            </p>
+          </a>
+          <a href="https://replit.com" target="_blank" class="link-card">
+            <h3>Replit</h3>
+            <p>Онлайн-компилятор и среда разработки прямо в браузере.</p>
+          </a>
+          <a
+            href="https://subs.anon-vpn-service.online/subs/zKQ77Hau50LXMcrH"
+            target="_blank"
+            class="link-card"
+          >
+            <h3>ANON VPN</h3>
+            <p>самый крутоц VPN, ловит даже на Юпитере</p>
+          </a>
+        </div>
+      </section>
+
+      <section id="cheatsheet" class="content-section">
+        <h2>Шпаргалка по программированию</h2>
+
+        <div class="cheatsheet-container">
+          <div class="cheatsheet-info">
+            <h3>Базовые типы данных (на примере Python)</h3>
+            <ul class="styled-list">
+              <li>
+                <strong>int</strong> — Целые числа (например: <code>42</code>,
+                <code>-5</code>)
+              </li>
+              <li>
+                <strong>float</strong> — Числа с плавающей точкой (например:
+                <code>3.14</code>)
+              </li>
+              <li>
+                <strong>str</strong> — Строки текста (например:
+                <code>"Привет, мир!"</code>)
+              </li>
+              <li>
+                <strong>bool</strong> — Логический тип (<code>True</code> или
+                <code>False</code>)
+              </li>
+              <li>
+                <strong>list</strong> — Список / динамический массив (например:
+                <code>[1, 2, 3]</code>)
+              </li>
+            </ul>
+          </div>
+
+          <div class="interactive-box">
+            <h3>Случайный IT-термин</h3>
+            <div id="term-display" class="term-card">
+              Нажмите кнопку ниже, чтобы узнать что-то новое!
+            </div>
+            <button id="next-term-btn" class="btn-primary">
+              Показать термин
+            </button>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>
+        &copy; 2026 | Группа 1ИСП | Разработано с помощью Gemini AI в учебных
+        целях.
+      </p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
